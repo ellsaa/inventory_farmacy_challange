@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1776051974,
+        "namaobat": "Vitamin",
+        "foto": "https://cdn.pixabay.com/photo/2022/12/17/14/20/vitamins-7661774_1280.jpg",
+        "kategori": "Vitamin",
+        "status": "Tersedia",
+        "deskripsi": "Vitamin Penambah Nafsu Makan"
+    },
+    {
+        "id": 1776052070,
+        "namaobat": "Obat Medicine",
+        "foto": "https://cdn.pixabay.com/photo/2014/02/03/11/51/medicine-257349_1280.jpg",
+        "kategori": "Tablet",
+        "status": "Tersedia",
+        "deskripsi": "AntiBiotik "
+    },
+    {
+        "id": 1776052222,
+        "namaobat": "Tablet 200",
+        "foto": "https://cdn.pixabay.com/photo/2020/10/02/09/01/tablets-5620566_1280.jpg",
+        "kategori": "Tablet",
+        "status": "Tersedia",
+        "deskripsi": "Obat Penurun Panas untuk Dewasa"
+    },
+    {
+        "id": 1776052277,
+        "namaobat": "Suntik Vaksin",
+        "foto": "https://cdn.pixabay.com/photo/2020/12/16/05/04/medical-5835701_1280.jpg",
+        "kategori": "AlatKesehatan",
+        "status": "Tersedia",
+        "deskripsi": "Suntikan untuk memperkuat imunitas tubuh anak"
+    },
+    {
+        "id": 1776052354,
+        "namaobat": "Pil",
+        "foto": "https://cdn.pixabay.com/photo/2017/08/07/20/10/pills-2607338_1280.jpg",
+        "kategori": "Vitamin",
+        "status": "Tersedia",
+        "deskripsi": "untuk menigkatkan nafsu makan anak anak"
+    },
+    {
+        "id": 1776052437,
+        "namaobat": "Vacine",
+        "foto": "https://cdn.pixabay.com/photo/2022/09/08/05/58/covid-19-7440167_1280.jpg",
+        "kategori": "Sirup",
+        "status": "Tersedia",
+        "deskripsi": "Sirup untuk orang yang ingin vaksin"
+    },
+    {
+        "id": 1776053032,
+        "namaobat": "Alat Deteksi Diabetes",
+        "foto": "https://cdn.pixabay.com/photo/2015/05/21/11/16/diabetes-777001_1280.jpg",
+        "kategori": "AlatKesehatan",
+        "status": "Tersedia",
+        "deskripsi": "Alat untuk mendeteksi orang itu diabetes atau tidak"
+    }
+]
